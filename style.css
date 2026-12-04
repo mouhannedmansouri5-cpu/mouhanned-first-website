@@ -47,3 +47,12 @@ ul {
     padding: 0;
     justify-content: center;
 }
+@media (max-width: 600px) {
+    section {
+        padding: 20px;
+    }
+    ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
