@@ -1,1 +1,3 @@
-I learnt selectors ,changing colors,padding,shadow,marging, centering and I linked CSS, I feel I did well and I wish I get better quickly as I see the potential
+I learnt selectors ,changing colors,padding,shadow,marging, centering and I linked CSS, I feel I did well and I wish I get better quickly as I see the potential.
+Cycle to update my site: git add ./ git commit -m "message" / git push
+Live Server = only on my computer. Github Pages = public.
